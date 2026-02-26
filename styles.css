@@ -1,0 +1,28 @@
+body{
+	background-color: rgb(93, 93, 4);
+    color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(146, 8, 36);
+    text-shadow: 2px 2px black;
+}
+img{
+    max-width: 50%;
+    border:3px solid black;
+    padding: 4px;
+    background-color: gainsboro;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+a:hover{
+    color: blanchedalmond;
+    text-decoration: underline;
+}
